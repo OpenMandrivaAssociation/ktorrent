@@ -69,6 +69,7 @@ KTorrent is a BitTorrent program for KDE. Its main features are:
 %{_bindir}/*
 %{_qtdir}/plugins/ktorrent_plugins/
 %{_datadir}/knotifications6/ktorrent.notifyrc
+%{_datadir}/config.kcfg/ktorrent.kcfg
 %{_datadir}/kxmlgui5/ktorrent
 %{_datadir}/applications/org.kde.ktorrent.desktop
 %{_iconsdir}/*/*/*/*
