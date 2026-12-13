@@ -47,6 +47,7 @@ BuildRequires:	cmake(KF6DNSSD)
 BuildRequires:	cmake(KF6IconThemes)
 BuildRequires:	cmake(KF6Plotting)
 BuildRequires:	cmake(KF6Syndication)
+BuildRequires:	cmake(KF6CoreAddons)
 BuildRequires:	cmake(Phonon4Qt6)
 BuildRequires:	pkgconfig(libmaxminddb)
 BuildRequires:	cmake
