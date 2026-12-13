@@ -21,6 +21,7 @@ Source0:	http://download.kde.org/%{stable}/release-service/%{version}/src/ktorre
 Patch1:		ktorrent-4.3.1-enable-dht-by-default.patch
 #Patch2:		ktorrent-5.1.1-geoip.patch
 
+BuildRequires:	cmake(ECM)
 BuildRequires:	boost-devel
 BuildRequires:	gmp-devel
 BuildRequires:	cmake(KTorrent6) >= 2.1
